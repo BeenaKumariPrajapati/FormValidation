@@ -1,0 +1,8 @@
+.error-message {
+    color: red;
+    font-size: 0.9em;
+}
+#strengthBar{
+    height: 8px;
+    margin: 5px;
+}
